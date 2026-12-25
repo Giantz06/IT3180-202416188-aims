@@ -3,6 +3,8 @@
 Định dạng theo [Keep a Changelog](https://keepachangelog.com), đánh số theo [Semantic Versioning](https://semver.org).
 
 ## [Unreleased]
+### Added
+- `Cart.sort_by_title()` và `Cart.sort_by_cost()`
 
 ## [1.0.0] - 2026-12-25
 ### Added
