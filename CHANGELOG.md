@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-25
+### Fixed
+- `search_by_title()` phân biệt hoa thường (#22)
+
 ## [1.0.0] - 2026-12-25
 ### Added
 - `Cart.print_cart()` in chi tiết giỏ hàng, có xử lý giỏ trống
